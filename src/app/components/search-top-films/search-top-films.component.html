@@ -1,0 +1,10 @@
+<div class="search-top-films">
+  <app-films-grid [films]="films"></app-films-grid>
+  @if(totalPages > 1) {
+  <app-pagination
+    [currentPage]="currentPage"
+    [totalPages]="totalPages"
+    (pageChanged)="onPageChanges($event)"
+  ></app-pagination>
+  }
+</div>

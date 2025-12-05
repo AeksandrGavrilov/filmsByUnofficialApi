@@ -1,0 +1,29 @@
+.header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.genre-list {
+  min-width: 150px;
+  min-height: 50px;
+  max-height: 450px;
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+
+  background-color: aquamarine;
+  border-radius: 10px;
+}
+.genre-list-item {
+  list-style: none;
+}
+.genre-list-item__button {
+  width: 120px;
+  height: 25px;
+  margin: 8px 10px;
+  background: rgb(167, 167, 230);
+  cursor: pointer;
+}
+.cdk-connected-overlay-backdrop-class {
+  background-color: red;
+}

@@ -1,0 +1,41 @@
+<div class="header">
+  <div class="container">
+    <h1>
+      <a href="">Фильмы</a>
+    </h1>
+    <button (click)="getFilms()">Топ 250</button>
+    <button
+      id="genre250"
+      cdkOverlayOrigin
+      #trigger="cdkOverlayOrigin"
+      (click)="toggleMenu()"
+    >
+      Поиск по жанрам
+    </button>
+    <ng-template
+      id="modalGenreList"
+      cdkConnectedOverlay
+      [cdkConnectedOverlayOrigin]="trigger"
+      [cdkConnectedOverlayOpen]="isModalvisible"
+      (overlayOutsideClick)="closeMenu()"
+      [cdkConnectedOverlayHasBackdrop]="true"
+      cdkConnectedOverlayBackdropClass="films-genre-backdrop"
+    >
+      <div>
+        <ul class="genre-list" cdkMenu>
+          @for (item of menuItems; track item.id){
+          <li class="genre-list-item">
+            <button
+              class="genre-list-item__button"
+              cdkMenuItem
+              (click)="selectGenre(item)"
+            >
+              {{ item.genre }}
+            </button>
+          </li>
+          }
+        </ul>
+      </div>
+    </ng-template>
+  </div>
+</div>

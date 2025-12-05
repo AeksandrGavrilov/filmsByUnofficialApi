@@ -1,0 +1,10 @@
+.grid {
+  display: flex;
+  justify-content: center;
+}
+.films-grid {
+  max-height: 1300px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: start;
+}

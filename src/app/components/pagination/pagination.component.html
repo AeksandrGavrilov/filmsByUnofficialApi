@@ -1,0 +1,12 @@
+<div class="pagination-block">
+  <div class="container">
+    <div class="pagination"></div>
+    <div class="pagination-items">
+      @for (page of pages; track $index) {
+      <button (click)="goToPage(page)" [class.active]="page === currentPage()">
+        {{ page }}
+      </button>
+      }
+    </div>
+  </div>
+</div>
