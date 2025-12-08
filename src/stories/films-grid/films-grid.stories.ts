@@ -1,7 +1,21 @@
+import { Component, input, Input } from '@angular/core';
 import { FilmsGridComponent } from '../../app/components/films-grid/films-grid.component';
 import { Films } from '../../app/interfaces/interfaces';
 import { Meta, StoryObj } from '@storybook/angular';
 
+@Component({
+  selector: 'app-films-grid-story',
+  template: `
+    <div style="width: 1600px; margin: 0 auto; padding: 20px; overflow: auto;">
+      <app-films-grid [films]="films()"></app-films-grid>
+    </div>
+  `,
+  standalone: true,
+  imports: [FilmsGridComponent],
+})
+class FilmsGridStoryComponent {
+  films = input<Films[]>();
+}
 const exampleFilm: Films = {
   kinopoiskId: 1,
   imdbId: 'tt0111161',
@@ -30,15 +44,22 @@ const generateFilms = (count: number): Films[] => {
   }
   return films;
 };
-const meta: Meta<FilmsGridComponent> = {
+const meta: Meta<FilmsGridStoryComponent> = {
   title: 'Componetns/Films Grid',
-  component: FilmsGridComponent,
+  component: FilmsGridStoryComponent,
   tags: ['autodocs'],
+  parameters: {
+    layout: 'fullscreen',
+    option: {
+      showPanel: true,
+    },
+  },
 };
 export default meta;
-type Story = StoryObj<FilmsGridComponent>;
+type Story = StoryObj<FilmsGridStoryComponent>;
 
 export const Default: Story = {
+  name: 'шесть фильмов в сетке',
   args: { films: generateFilms(6) },
   argTypes: {
     films: {
@@ -48,5 +69,6 @@ export const Default: Story = {
 };
 
 export const MaxFilms: Story = {
+  name: 'Максимальное число фильмов в сетке',
   args: { films: generateFilms(20) },
 };
