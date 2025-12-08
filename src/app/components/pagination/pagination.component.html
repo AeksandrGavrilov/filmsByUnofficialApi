@@ -3,7 +3,11 @@
     <div class="pagination"></div>
     <div class="pagination-items">
       @for (page of pages; track $index) {
-      <button (click)="goToPage(page)" [class.active]="page === currentPage()">
+      <button
+        class="pagination-button"
+        (click)="goToPage(page)"
+        [class.active]="page === currentPage()"
+      >
         {{ page }}
       </button>
       }

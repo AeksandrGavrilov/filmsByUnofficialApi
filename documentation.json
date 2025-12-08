@@ -1,0 +1,1758 @@
+{
+    "pipes": [],
+    "interfaces": [
+        {
+            "name": "Films",
+            "id": "interface-Films-a6bf008895f0acd18f08366771b006d54fb882c9dc40859d302c434e1597ea07b670174a47eb0796459fb496018bf42231c8aa5c9e0e29b737561dde96e3916e",
+            "file": "src/app/interfaces/interfaces.ts",
+            "deprecated": false,
+            "deprecationMessage": "",
+            "type": "interface",
+            "sourceCode": "export interface FilterApiResponseInterface {\r\n  genres: GenreInterface[];\r\n  countries: Array<{ id: number; country: string }>;\r\n}\r\nexport interface GenreInterface {\r\n  id: number;\r\n  genre: string;\r\n}\r\n\r\nexport interface FilmsCollectionResponse {\r\n  total: number;\r\n  totalPages: number;\r\n  items: Films[];\r\n}\r\nexport interface Films {\r\n  kinopoiskId: number;\r\n  imdbId: string;\r\n  nameRu?: string;\r\n  nameEn?: string | null;\r\n  nameOriginal: string;\r\n  countries: Array<{ country: string }>;\r\n  genres: Array<{ genre: string }>;\r\n  ratingKinopoisk?: number | null;\r\n  ratingImdb?: number | null;\r\n  year: number;\r\n  type: string;\r\n  posterUrl?: string | null;\r\n  posterUrlPreview?: string | null;\r\n  coverUrl?: string | null;\r\n  logoUrl?: string | null;\r\n  description?: string;\r\n  ratingAgeLimits?: string | null;\r\n}\r\n",
+            "properties": [
+                {
+                    "name": "countries",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Array<literal type>",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 21
+                },
+                {
+                    "name": "coverUrl",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 29
+                },
+                {
+                    "name": "description",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 31
+                },
+                {
+                    "name": "genres",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Array<literal type>",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 22
+                },
+                {
+                    "name": "imdbId",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 17
+                },
+                {
+                    "name": "kinopoiskId",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 16
+                },
+                {
+                    "name": "logoUrl",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 30
+                },
+                {
+                    "name": "nameEn",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 19
+                },
+                {
+                    "name": "nameOriginal",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 20
+                },
+                {
+                    "name": "nameRu",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 18
+                },
+                {
+                    "name": "posterUrl",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 27
+                },
+                {
+                    "name": "posterUrlPreview",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 28
+                },
+                {
+                    "name": "ratingAgeLimits",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 32
+                },
+                {
+                    "name": "ratingImdb",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 24
+                },
+                {
+                    "name": "ratingKinopoisk",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number | null",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 23
+                },
+                {
+                    "name": "type",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 26
+                },
+                {
+                    "name": "year",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 25
+                }
+            ],
+            "indexSignatures": [],
+            "kind": 172,
+            "methods": [],
+            "extends": []
+        },
+        {
+            "name": "FilmsCollectionResponse",
+            "id": "interface-FilmsCollectionResponse-a6bf008895f0acd18f08366771b006d54fb882c9dc40859d302c434e1597ea07b670174a47eb0796459fb496018bf42231c8aa5c9e0e29b737561dde96e3916e",
+            "file": "src/app/interfaces/interfaces.ts",
+            "deprecated": false,
+            "deprecationMessage": "",
+            "type": "interface",
+            "sourceCode": "export interface FilterApiResponseInterface {\r\n  genres: GenreInterface[];\r\n  countries: Array<{ id: number; country: string }>;\r\n}\r\nexport interface GenreInterface {\r\n  id: number;\r\n  genre: string;\r\n}\r\n\r\nexport interface FilmsCollectionResponse {\r\n  total: number;\r\n  totalPages: number;\r\n  items: Films[];\r\n}\r\nexport interface Films {\r\n  kinopoiskId: number;\r\n  imdbId: string;\r\n  nameRu?: string;\r\n  nameEn?: string | null;\r\n  nameOriginal: string;\r\n  countries: Array<{ country: string }>;\r\n  genres: Array<{ genre: string }>;\r\n  ratingKinopoisk?: number | null;\r\n  ratingImdb?: number | null;\r\n  year: number;\r\n  type: string;\r\n  posterUrl?: string | null;\r\n  posterUrlPreview?: string | null;\r\n  coverUrl?: string | null;\r\n  logoUrl?: string | null;\r\n  description?: string;\r\n  ratingAgeLimits?: string | null;\r\n}\r\n",
+            "properties": [
+                {
+                    "name": "items",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Films[]",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 13
+                },
+                {
+                    "name": "total",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 11
+                },
+                {
+                    "name": "totalPages",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 12
+                }
+            ],
+            "indexSignatures": [],
+            "kind": 172,
+            "methods": [],
+            "extends": []
+        },
+        {
+            "name": "FilterApiResponseInterface",
+            "id": "interface-FilterApiResponseInterface-a6bf008895f0acd18f08366771b006d54fb882c9dc40859d302c434e1597ea07b670174a47eb0796459fb496018bf42231c8aa5c9e0e29b737561dde96e3916e",
+            "file": "src/app/interfaces/interfaces.ts",
+            "deprecated": false,
+            "deprecationMessage": "",
+            "type": "interface",
+            "sourceCode": "export interface FilterApiResponseInterface {\r\n  genres: GenreInterface[];\r\n  countries: Array<{ id: number; country: string }>;\r\n}\r\nexport interface GenreInterface {\r\n  id: number;\r\n  genre: string;\r\n}\r\n\r\nexport interface FilmsCollectionResponse {\r\n  total: number;\r\n  totalPages: number;\r\n  items: Films[];\r\n}\r\nexport interface Films {\r\n  kinopoiskId: number;\r\n  imdbId: string;\r\n  nameRu?: string;\r\n  nameEn?: string | null;\r\n  nameOriginal: string;\r\n  countries: Array<{ country: string }>;\r\n  genres: Array<{ genre: string }>;\r\n  ratingKinopoisk?: number | null;\r\n  ratingImdb?: number | null;\r\n  year: number;\r\n  type: string;\r\n  posterUrl?: string | null;\r\n  posterUrlPreview?: string | null;\r\n  coverUrl?: string | null;\r\n  logoUrl?: string | null;\r\n  description?: string;\r\n  ratingAgeLimits?: string | null;\r\n}\r\n",
+            "properties": [
+                {
+                    "name": "countries",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Array<literal type>",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 3
+                },
+                {
+                    "name": "genres",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "GenreInterface[]",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 2
+                }
+            ],
+            "indexSignatures": [],
+            "kind": 172,
+            "methods": [],
+            "extends": []
+        },
+        {
+            "name": "GenreInterface",
+            "id": "interface-GenreInterface-a6bf008895f0acd18f08366771b006d54fb882c9dc40859d302c434e1597ea07b670174a47eb0796459fb496018bf42231c8aa5c9e0e29b737561dde96e3916e",
+            "file": "src/app/interfaces/interfaces.ts",
+            "deprecated": false,
+            "deprecationMessage": "",
+            "type": "interface",
+            "sourceCode": "export interface FilterApiResponseInterface {\r\n  genres: GenreInterface[];\r\n  countries: Array<{ id: number; country: string }>;\r\n}\r\nexport interface GenreInterface {\r\n  id: number;\r\n  genre: string;\r\n}\r\n\r\nexport interface FilmsCollectionResponse {\r\n  total: number;\r\n  totalPages: number;\r\n  items: Films[];\r\n}\r\nexport interface Films {\r\n  kinopoiskId: number;\r\n  imdbId: string;\r\n  nameRu?: string;\r\n  nameEn?: string | null;\r\n  nameOriginal: string;\r\n  countries: Array<{ country: string }>;\r\n  genres: Array<{ genre: string }>;\r\n  ratingKinopoisk?: number | null;\r\n  ratingImdb?: number | null;\r\n  year: number;\r\n  type: string;\r\n  posterUrl?: string | null;\r\n  posterUrlPreview?: string | null;\r\n  coverUrl?: string | null;\r\n  logoUrl?: string | null;\r\n  description?: string;\r\n  ratingAgeLimits?: string | null;\r\n}\r\n",
+            "properties": [
+                {
+                    "name": "genre",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 7
+                },
+                {
+                    "name": "id",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 6
+                }
+            ],
+            "indexSignatures": [],
+            "kind": 172,
+            "methods": [],
+            "extends": []
+        }
+    ],
+    "injectables": [
+        {
+            "name": "GetFilmsByGenreService",
+            "id": "injectable-GetFilmsByGenreService-c5b666d003692b3f779e29c173c4eb4f56481574b46dc20692c68cf8937eb125081b4382ff784c800a0228359f519440032737b7270f2df71df87fe282aae577",
+            "file": "src/app/services/get-films-by-genre.service.ts",
+            "properties": [
+                {
+                    "name": "API_URL",
+                    "defaultValue": "environment.API_URL",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 12
+                },
+                {
+                    "name": "headers",
+                    "defaultValue": "new HttpHeaders({\r\n    'X-API-KEY': environment.API_KEY,\r\n    accept: 'application/json',\r\n  })",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 14
+                },
+                {
+                    "name": "http",
+                    "defaultValue": "inject(HttpClient)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 11
+                }
+            ],
+            "methods": [
+                {
+                    "name": "getFilmsByGenre",
+                    "args": [
+                        {
+                            "name": "genreId",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": ""
+                        },
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1"
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "Observable<FilmsCollectionResponse>",
+                    "typeParameters": [],
+                    "line": 19,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "genreId",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        },
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "getFilmsCollection",
+                    "args": [
+                        {
+                            "name": "genreId",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": ""
+                        },
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1"
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "Observable<Films[]>",
+                    "typeParameters": [],
+                    "line": 38,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "genreId",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        },
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "description": "",
+            "rawdescription": "\n",
+            "sourceCode": "import { inject, Injectable } from '@angular/core';\r\nimport { catchError, map, Observable, of, tap } from 'rxjs';\r\nimport { Films, FilmsCollectionResponse } from '../interfaces/interfaces';\r\nimport { HttpClient, HttpHeaders } from '@angular/common/http';\r\nimport { environment } from '../../environments/environment.development';\r\n\r\n@Injectable({\r\n  providedIn: 'root',\r\n})\r\nexport class GetFilmsByGenreService {\r\n  http = inject(HttpClient);\r\n  API_URL = environment.API_URL;\r\n\r\n  headers = new HttpHeaders({\r\n    'X-API-KEY': environment.API_KEY,\r\n    accept: 'application/json',\r\n  });\r\n\r\n  getFilmsByGenre(\r\n    genreId: number,\r\n    page: number = 1\r\n  ): Observable<FilmsCollectionResponse> {\r\n    return this.http\r\n      .get<FilmsCollectionResponse>(\r\n        `${this.API_URL}/v2.2/films?genres=${genreId}&order=RATING&type=ALL&ratingFrom=0&ratingTo=10&yearFrom=1000&yearTo=3000&page=${page}`,\r\n        { headers: this.headers }\r\n      )\r\n      .pipe(\r\n        tap((response) => {\r\n          console.log(`Получена коллекция по жанру ${genreId}`, response);\r\n        }),\r\n        catchError((error) => {\r\n          console.log('Поиск по жанрам не удался', error);\r\n          return of({ total: 0, totalPages: 0, items: [] });\r\n        })\r\n      );\r\n  }\r\n  getFilmsCollection(genreId: number, page: number = 1): Observable<Films[]> {\r\n    return this.getFilmsByGenre(genreId).pipe(\r\n      map((respones) => {\r\n        return respones.items;\r\n      })\r\n    );\r\n  }\r\n}\r\n",
+            "extends": [],
+            "type": "injectable"
+        },
+        {
+            "name": "GetFilmsService",
+            "id": "injectable-GetFilmsService-ae3a052250de807e205c4f2ba1cd8f461a076bbaba7b6af0a5e2fec0e505ed59f4966797b7269f22f6cc229735833b8d66a43e119290fcc7e68eeca4d5c2337b",
+            "file": "src/app/services/get-films.service.ts",
+            "properties": [
+                {
+                    "name": "API_URL",
+                    "defaultValue": "environment.API_URL",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 12
+                },
+                {
+                    "name": "headers",
+                    "defaultValue": "new HttpHeaders({\r\n    'X-API-KEY': environment.API_KEY,\r\n    accept: 'application/json',\r\n  })",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 14
+                },
+                {
+                    "name": "http",
+                    "defaultValue": "inject(HttpClient)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 11
+                }
+            ],
+            "methods": [
+                {
+                    "name": "getFilmsCollection",
+                    "args": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1"
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "Observable<Films[]>",
+                    "typeParameters": [],
+                    "line": 33,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "getObjectCollection",
+                    "args": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1"
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "Observable<FilmsCollectionResponse>",
+                    "typeParameters": [],
+                    "line": 19,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "defaultValue": "1",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "description": "",
+            "rawdescription": "\n",
+            "sourceCode": "import { HttpClient, HttpHeaders } from '@angular/common/http';\r\nimport { inject, Injectable } from '@angular/core';\r\nimport { environment } from '../../environments/environment.development';\r\nimport { catchError, map, Observable, of, tap } from 'rxjs';\r\nimport { Films, FilmsCollectionResponse } from '../interfaces/interfaces';\r\n\r\n@Injectable({\r\n  providedIn: 'root',\r\n})\r\nexport class GetFilmsService {\r\n  http = inject(HttpClient);\r\n  API_URL = environment.API_URL;\r\n\r\n  headers = new HttpHeaders({\r\n    'X-API-KEY': environment.API_KEY,\r\n    accept: 'application/json',\r\n  });\r\n\r\n  getObjectCollection(page: number = 1): Observable<FilmsCollectionResponse> {\r\n    return this.http\r\n      .get<FilmsCollectionResponse>(\r\n        `${this.API_URL}/v2.2/films/collections?type=TOP_250_MOVIES&page=${page}`,\r\n        { headers: this.headers }\r\n      )\r\n      .pipe(\r\n        catchError((error) => {\r\n          console.error('Фильмы не получены', error);\r\n          return of({ total: 0, totalPages: 0, items: [] });\r\n        })\r\n      );\r\n  }\r\n\r\n  getFilmsCollection(page: number = 1): Observable<Films[]> {\r\n    return this.getObjectCollection().pipe(map((response) => response.items));\r\n  }\r\n}\r\n",
+            "extends": [],
+            "type": "injectable"
+        },
+        {
+            "name": "GetGenresApiService",
+            "id": "injectable-GetGenresApiService-4278e2e5e8886834992b69d888fa420d1c0e6dc44c8a9ee4a141cca61b17c311e66f81191e347de5debfdde9f54b84b62e9b3179de83143a2e8653c7a9a7cbc7",
+            "file": "src/app/services/get-genres-api.service.ts",
+            "properties": [
+                {
+                    "name": "apiUrl",
+                    "defaultValue": "environment.API_URL",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 14
+                },
+                {
+                    "name": "headers",
+                    "defaultValue": "new HttpHeaders({\r\n    'X-API-KEY': environment.API_KEY,\r\n    accept: 'application/json',\r\n  })",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 17
+                },
+                {
+                    "name": "http",
+                    "defaultValue": "inject(HttpClient)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 15
+                }
+            ],
+            "methods": [
+                {
+                    "name": "getGenres",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "Observable<GenreInterface[]>",
+                    "typeParameters": [],
+                    "line": 22,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "description": "",
+            "rawdescription": "\n",
+            "sourceCode": "import { HttpClient, HttpHeaders } from '@angular/common/http';\r\nimport { inject, Injectable } from '@angular/core';\r\nimport { catchError, map, Observable, of } from 'rxjs';\r\nimport {\r\n  FilterApiResponseInterface,\r\n  GenreInterface,\r\n} from '../interfaces/interfaces';\r\nimport { environment } from '../../environments/environment.development';\r\n\r\n@Injectable({\r\n  providedIn: 'root',\r\n})\r\nexport class GetGenresApiService {\r\n  apiUrl = environment.API_URL;\r\n  http = inject(HttpClient);\r\n\r\n  headers = new HttpHeaders({\r\n    'X-API-KEY': environment.API_KEY,\r\n    accept: 'application/json',\r\n  });\r\n\r\n  getGenres(): Observable<GenreInterface[]> {\r\n    return this.http\r\n      .get<FilterApiResponseInterface>(`${this.apiUrl}/v2.2/films/filters`, {\r\n        headers: this.headers,\r\n      })\r\n      .pipe(\r\n        map((response: FilterApiResponseInterface) => response.genres),\r\n        catchError((error) => {\r\n          console.error('Жанры не получены', error);\r\n          return of([]);\r\n        })\r\n      );\r\n  }\r\n}\r\n",
+            "extends": [],
+            "type": "injectable"
+        }
+    ],
+    "guards": [],
+    "interceptors": [],
+    "classes": [],
+    "directives": [],
+    "components": [
+        {
+            "name": "AppComponent",
+            "id": "component-AppComponent-f91ef4baada9c091cbecf9665c0a0fdd4ecc8a5528613e4203887cf3e392f4cbd0d43f38be6a3020f60e2e873b04c504e5130008a89567699df4ec44d9c57d49",
+            "file": "src/app/app.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-root",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./app.component.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [],
+            "outputsClass": [],
+            "propertiesClass": [
+                {
+                    "name": "title",
+                    "defaultValue": "'films'",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "string",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 12
+                }
+            ],
+            "methodsClass": [],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": false,
+            "imports": [
+                {
+                    "name": "RouterOutlet"
+                },
+                {
+                    "name": "HeaderComponent",
+                    "type": "component"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component } from '@angular/core';\r\nimport { RouterOutlet } from '@angular/router';\r\nimport { HeaderComponent } from './components/header/header.component';\r\n\r\n@Component({\r\n  selector: 'app-root',\r\n  imports: [RouterOutlet, HeaderComponent],\r\n  templateUrl: './app.component.html',\r\n  styleUrl: './app.component.scss',\r\n})\r\nexport class AppComponent {\r\n  title = 'films';\r\n}\r\n",
+            "styleUrl": "./app.component.scss",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "templateData": "<app-header></app-header>\r\n<router-outlet></router-outlet>\r\n"
+        },
+        {
+            "name": "FilmsCardComponent",
+            "id": "component-FilmsCardComponent-e7a06b5d5707465db7a21a049147155d31351abdf6154b78d514c2d29fb07c689b16d2e214b597fde96962824124a03520e3790376658c2a387e5b3d206ce860",
+            "file": "src/app/components/films-card/films-card.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-films-card",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./films-card.component.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [
+                {
+                    "name": "film",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Films",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 13,
+                    "required": true
+                }
+            ],
+            "outputsClass": [],
+            "propertiesClass": [],
+            "methodsClass": [],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [
+                {
+                    "name": "CommonModule",
+                    "type": "module"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { CommonModule } from '@angular/common';\r\nimport { Component, Input, input } from '@angular/core';\r\nimport { Films } from '../../interfaces/interfaces';\r\n\r\n@Component({\r\n  selector: 'app-films-card',\r\n  imports: [CommonModule],\r\n  templateUrl: './films-card.component.html',\r\n  styleUrl: './films-card.component.scss',\r\n  standalone: true,\r\n})\r\nexport class FilmsCardComponent {\r\n  film = input.required<Films>();\r\n}\r\n",
+            "styleUrl": "./films-card.component.scss",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "templateData": "<div class=\"films-card\">\r\n  <div class=\"films-card-poster\">\r\n    <img [src]=\"film().posterUrlPreview\" alt=\"\" />\r\n  </div>\r\n  <div class=\"films-card-title\">\r\n    <h2>{{ film().nameRu }}</h2>\r\n  </div>\r\n</div>\r\n"
+        },
+        {
+            "name": "FilmsGridComponent",
+            "id": "component-FilmsGridComponent-551781991a3818ea5a9fb578677999b9e305b746b140169a8b300cb47bf35313ab713f6df740a7c9908c0e4a1b1f6bf006d56b59b0d61c00430283b17437f4cd",
+            "file": "src/app/components/films-grid/films-grid.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-films-grid",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./films-grid.component.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [
+                {
+                    "name": "films",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Films[]",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 14,
+                    "required": true
+                }
+            ],
+            "outputsClass": [],
+            "propertiesClass": [],
+            "methodsClass": [],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [
+                {
+                    "name": "FilmsCardComponent",
+                    "type": "component"
+                },
+                {
+                    "name": "CommonModule",
+                    "type": "module"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component, input, Input } from '@angular/core';\r\nimport { FilmsCardComponent } from '../films-card/films-card.component';\r\nimport { CommonModule } from '@angular/common';\r\nimport { Films } from '../../interfaces/interfaces';\r\n\r\n@Component({\r\n  selector: 'app-films-grid',\r\n  imports: [FilmsCardComponent, CommonModule],\r\n  templateUrl: './films-grid.component.html',\r\n  styleUrl: './films-grid.component.scss',\r\n  standalone: true,\r\n})\r\nexport class FilmsGridComponent {\r\n  films = input.required<Films[]>();\r\n}\r\n",
+            "styleUrl": "./films-grid.component.scss",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "templateData": "<div class=\"grid\">\r\n  <div class=\"container\">\r\n    <div class=\"films-grid\">\r\n      @for( film of films(); track film.kinopoiskId) {\r\n      <app-films-card [film]=\"film\"></app-films-card>\r\n      }\r\n    </div>\r\n  </div>\r\n</div>\r\n"
+        },
+        {
+            "name": "HeaderComponent",
+            "id": "component-HeaderComponent-7ce3eb9a6a17af9ed6934d8a5cc6408b2af7fe84510e61f625315fea92cfa4944e03cde884ea7a21640f5a5ff98cb26c3d134499cca4bde687790b510329bdd8",
+            "file": "src/app/components/header/header.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-header",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./header.component.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [],
+            "outputsClass": [],
+            "propertiesClass": [
+                {
+                    "name": "cdkOverlay",
+                    "defaultValue": "inject(Overlay)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 32
+                },
+                {
+                    "name": "films250Service",
+                    "defaultValue": "inject(GetFilmsService)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 34
+                },
+                {
+                    "name": "genresService",
+                    "defaultValue": "inject(GetGenresApiService)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 33
+                },
+                {
+                    "name": "isModalvisible",
+                    "defaultValue": "false",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "boolean",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 31
+                },
+                {
+                    "name": "menuItems",
+                    "defaultValue": "[]",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "GenreInterface[]",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 36
+                },
+                {
+                    "name": "router",
+                    "defaultValue": "inject(Router)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 35
+                }
+            ],
+            "methodsClass": [
+                {
+                    "name": "closeMenu",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 44,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "getFilms",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 68,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "loadGenres",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 47,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "ngOnInit",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 38,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "selectGenre",
+                    "args": [
+                        {
+                            "name": "genre",
+                            "type": "GenreInterface",
+                            "deprecated": false,
+                            "deprecationMessage": ""
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 60,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "genre",
+                            "type": "GenreInterface",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "toggleMenu",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 41,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [
+                {
+                    "name": "CdkMenu"
+                },
+                {
+                    "name": "CdkMenuItem"
+                },
+                {
+                    "name": "CdkConnectedOverlay"
+                },
+                {
+                    "name": "CdkOverlayOrigin"
+                },
+                {
+                    "name": "DialogModule",
+                    "type": "module"
+                },
+                {
+                    "name": "ButtonModule",
+                    "type": "module"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component, inject, OnInit } from '@angular/core';\r\nimport {\r\n  CdkConnectedOverlay,\r\n  CdkOverlayOrigin,\r\n  Overlay,\r\n} from '@angular/cdk/overlay';\r\nimport { CdkMenu, CdkMenuItem } from '@angular/cdk/menu';\r\nimport { GetGenresApiService } from '../../services/get-genres-api.service';\r\nimport { GenreInterface } from '../../interfaces/interfaces';\r\nimport { catchError, of } from 'rxjs';\r\nimport { DialogModule } from 'primeng/dialog';\r\nimport { ButtonModule } from 'primeng/button';\r\nimport { GetFilmsService } from '../../services/get-films.service';\r\nimport { Router } from '@angular/router';\r\n\r\n@Component({\r\n  selector: 'app-header',\r\n  imports: [\r\n    CdkMenu,\r\n    CdkMenuItem,\r\n    CdkConnectedOverlay,\r\n    CdkOverlayOrigin,\r\n    DialogModule,\r\n    ButtonModule,\r\n  ],\r\n  templateUrl: './header.component.html',\r\n  styleUrl: './header.component.scss',\r\n  standalone: true,\r\n})\r\nexport class HeaderComponent implements OnInit {\r\n  isModalvisible: boolean = false;\r\n  cdkOverlay = inject(Overlay);\r\n  genresService = inject(GetGenresApiService);\r\n  films250Service = inject(GetFilmsService);\r\n  router = inject(Router);\r\n  menuItems: GenreInterface[] = [];\r\n\r\n  ngOnInit(): void {\r\n    this.loadGenres();\r\n  }\r\n  toggleMenu(): void {\r\n    this.isModalvisible = !this.isModalvisible;\r\n  }\r\n  closeMenu(): void {\r\n    this.isModalvisible = false;\r\n  }\r\n  loadGenres(): void {\r\n    this.genresService\r\n      .getGenres()\r\n      .pipe(\r\n        catchError((error) => {\r\n          console.error('Жанры не загружены', error);\r\n          return of([]);\r\n        })\r\n      )\r\n      .subscribe((genres) => {\r\n        this.menuItems = genres;\r\n      });\r\n  }\r\n  selectGenre(genre: GenreInterface): void {\r\n    console.log('Выбран жанр', genre.genre);\r\n    this.closeMenu();\r\n    this.router.navigate(['/search'], {\r\n      queryParams: { genre: genre.id },\r\n    });\r\n  }\r\n\r\n  getFilms(): void {\r\n    console.log('Навигация на /top250');\r\n    this.router.navigate(['/top250']).then((success) => {\r\n      console.log('Навигация успешна:', success);\r\n    });\r\n  }\r\n}\r\n",
+            "styleUrl": "./header.component.scss",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "implements": [
+                "OnInit"
+            ],
+            "templateData": "<div class=\"header\">\r\n  <div class=\"container\">\r\n    <h1>\r\n      <a href=\"\">Фильмы</a>\r\n    </h1>\r\n    <button (click)=\"getFilms()\">Топ 250</button>\r\n    <button\r\n      id=\"genre250\"\r\n      cdkOverlayOrigin\r\n      #trigger=\"cdkOverlayOrigin\"\r\n      (click)=\"toggleMenu()\"\r\n    >\r\n      Поиск по жанрам\r\n    </button>\r\n    <ng-template\r\n      id=\"modalGenreList\"\r\n      cdkConnectedOverlay\r\n      [cdkConnectedOverlayOrigin]=\"trigger\"\r\n      [cdkConnectedOverlayOpen]=\"isModalvisible\"\r\n      (overlayOutsideClick)=\"closeMenu()\"\r\n      [cdkConnectedOverlayHasBackdrop]=\"true\"\r\n      cdkConnectedOverlayBackdropClass=\"films-genre-backdrop\"\r\n    >\r\n      <div>\r\n        <ul class=\"genre-list\" cdkMenu>\r\n          @for (item of menuItems; track item.id){\r\n          <li class=\"genre-list-item\">\r\n            <button\r\n              class=\"genre-list-item__button\"\r\n              cdkMenuItem\r\n              (click)=\"selectGenre(item)\"\r\n            >\r\n              {{ item.genre }}\r\n            </button>\r\n          </li>\r\n          }\r\n        </ul>\r\n      </div>\r\n    </ng-template>\r\n  </div>\r\n</div>\r\n"
+        },
+        {
+            "name": "PaginationComponent",
+            "id": "component-PaginationComponent-2858e22dc63b36c92b1a419e034303bd30d9637671b3fdbe86f9ebd2e9330268c81e7bbd708372c8e5b3c5e0146c2220c6a7b8bdc6ab76d335693196e0e65d8a",
+            "file": "src/app/components/pagination/pagination.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-pagination",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./pagination.component.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [
+                {
+                    "name": "currentPage",
+                    "defaultValue": "1",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 18,
+                    "required": false
+                },
+                {
+                    "name": "totalPages",
+                    "defaultValue": "1",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 19,
+                    "required": false
+                }
+            ],
+            "outputsClass": [
+                {
+                    "name": "pageChanged",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 20,
+                    "required": false
+                }
+            ],
+            "propertiesClass": [],
+            "methodsClass": [
+                {
+                    "name": "goToPage",
+                    "args": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": ""
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 30,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import {\r\n  Component,\r\n  EventEmitter,\r\n  input,\r\n  Input,\r\n  output,\r\n  Output,\r\n} from '@angular/core';\r\n\r\n@Component({\r\n  selector: 'app-pagination',\r\n  imports: [],\r\n  templateUrl: './pagination.component.html',\r\n  styleUrl: './pagination.component.scss',\r\n  standalone: true,\r\n})\r\nexport class PaginationComponent {\r\n  currentPage = input<number>(1);\r\n  totalPages = input<number>(1);\r\n  pageChanged = output<number>();\r\n\r\n  get pages(): number[] {\r\n    const result: number[] = [];\r\n    for (let i = 1; i <= this.totalPages(); i++) {\r\n      result.push(i);\r\n    }\r\n    return result;\r\n  }\r\n\r\n  goToPage(page: number): void {\r\n    if (page >= 1 && page <= this.totalPages()) {\r\n      this.pageChanged.emit(page);\r\n    }\r\n  }\r\n}\r\n",
+            "styleUrl": "./pagination.component.scss",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "accessors": {
+                "pages": {
+                    "name": "pages",
+                    "getSignature": {
+                        "name": "pages",
+                        "type": "[]",
+                        "returnType": "number[]",
+                        "line": 22
+                    }
+                }
+            },
+            "templateData": "<div class=\"pagination-block\">\r\n  <div class=\"container\">\r\n    <div class=\"pagination\"></div>\r\n    <div class=\"pagination-items\">\r\n      @for (page of pages; track $index) {\r\n      <button\r\n        class=\"pagination-button\"\r\n        (click)=\"goToPage(page)\"\r\n        [class.active]=\"page === currentPage()\"\r\n      >\r\n        {{ page }}\r\n      </button>\r\n      }\r\n    </div>\r\n  </div>\r\n</div>\r\n"
+        },
+        {
+            "name": "SearchByGenreComponent",
+            "id": "component-SearchByGenreComponent-87bfb7615af1c19d98f14bb629a2a15094b54d0a5f2095b0a267eda333e10279b5cf8a61c68357ffb77b59e4beb7178c42bafc1f8086f965af831d31c59e5196",
+            "file": "src/app/components/search-by-genre/search-by-genre.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-search-by-genre",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./search-by-genre.component.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [],
+            "outputsClass": [],
+            "propertiesClass": [
+                {
+                    "name": "currentPage",
+                    "defaultValue": "1",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 21
+                },
+                {
+                    "name": "films",
+                    "defaultValue": "[]",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Films[]",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 19
+                },
+                {
+                    "name": "genreId",
+                    "defaultValue": "null",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number | null",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 20
+                },
+                {
+                    "name": "route",
+                    "defaultValue": "inject(ActivatedRoute)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 17
+                },
+                {
+                    "name": "routeSub",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Subscription",
+                    "indexKey": "",
+                    "optional": true,
+                    "description": "",
+                    "line": 24
+                },
+                {
+                    "name": "searchFilmsByGenre",
+                    "defaultValue": "inject(GetFilmsByGenreService)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 16
+                },
+                {
+                    "name": "totalPages",
+                    "defaultValue": "1",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 22
+                }
+            ],
+            "methodsClass": [
+                {
+                    "name": "loadFilms",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 46,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "ngOnDestroy",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 43,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "ngOnInit",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 26,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "onPageChange",
+                    "args": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": ""
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 65,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": false,
+            "imports": [
+                {
+                    "name": "FilmsGridComponent",
+                    "type": "component"
+                },
+                {
+                    "name": "PaginationComponent",
+                    "type": "component"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component, inject, OnDestroy, OnInit } from '@angular/core';\r\nimport { FilmsGridComponent } from '../films-grid/films-grid.component';\r\nimport { ActivatedRoute } from '@angular/router';\r\nimport { GetFilmsByGenreService } from '../../services/get-films-by-genre.service';\r\nimport { Films } from '../../interfaces/interfaces';\r\nimport { Subscription } from 'rxjs';\r\nimport { PaginationComponent } from '../pagination/pagination.component';\r\n\r\n@Component({\r\n  selector: 'app-search-by-genre',\r\n  imports: [FilmsGridComponent, PaginationComponent],\r\n  templateUrl: './search-by-genre.component.html',\r\n  styleUrl: './search-by-genre.component.scss',\r\n})\r\nexport class SearchByGenreComponent implements OnInit, OnDestroy {\r\n  searchFilmsByGenre = inject(GetFilmsByGenreService);\r\n  route = inject(ActivatedRoute);\r\n\r\n  films: Films[] = [];\r\n  genreId: number | null = null;\r\n  currentPage = 1;\r\n  totalPages = 1;\r\n\r\n  routeSub?: Subscription;\r\n\r\n  ngOnInit(): void {\r\n    this.routeSub = this.route.queryParamMap.subscribe((params) => {\r\n      const genreIdParam = params.get('genre');\r\n\r\n      if (genreIdParam) {\r\n        this.currentPage = 1;\r\n        this.genreId = Number(genreIdParam);\r\n        console.log(\r\n          'Идет загрузка фильмов по жанру:',\r\n          this.genreId,\r\n          'Номер страницы',\r\n          this.currentPage\r\n        );\r\n        this.loadFilms();\r\n      }\r\n    });\r\n  }\r\n  ngOnDestroy(): void {\r\n    this.routeSub?.unsubscribe();\r\n  }\r\n  loadFilms(): void {\r\n    if (this.genreId === null) {\r\n      console.log('Выбран \"нулевой\" жанр');\r\n      return;\r\n    }\r\n    this.searchFilmsByGenre\r\n      .getFilmsByGenre(this.genreId, this.currentPage)\r\n      .subscribe({\r\n        next: (respones) => {\r\n          console.log('Получены фильмы по жанру:', respones);\r\n          this.films = respones.items;\r\n          this.totalPages = respones.totalPages;\r\n        },\r\n        error: (error) => {\r\n          console.log('Не удалось загрузить фильмы по жанру', error);\r\n        },\r\n      });\r\n  }\r\n\r\n  onPageChange(page: number): void {\r\n    this.currentPage = page;\r\n    this.loadFilms();\r\n  }\r\n}\r\n",
+            "styleUrl": "./search-by-genre.component.scss",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "implements": [
+                "OnInit",
+                "OnDestroy"
+            ],
+            "templateData": "<div class=\"search-by-genre\">\r\n  <app-films-grid [films]=\"films\"></app-films-grid>\r\n  @if(totalPages > 1) {\r\n  <app-pagination\r\n    [currentPage]=\"currentPage\"\r\n    [totalPages]=\"totalPages\"\r\n    (pageChanged)=\"onPageChange($event)\"\r\n  ></app-pagination>\r\n  }\r\n</div>\r\n"
+        },
+        {
+            "name": "SearchTopFilmsComponent",
+            "id": "component-SearchTopFilmsComponent-585c3ff3efe315d57894fbf25f325ea61bba661b953f9e520023986efea06e2018eb4eabca0abe9b314b9daadc946780c5dcae2238f79df662473878e102f4d7",
+            "file": "src/app/components/search-top-films/search-top-films.component.ts",
+            "encapsulation": [],
+            "entryComponents": [],
+            "inputs": [],
+            "outputs": [],
+            "providers": [],
+            "selector": "app-search-top-films",
+            "styleUrls": [],
+            "styles": [],
+            "templateUrl": [
+                "./search-top-films.component.html"
+            ],
+            "viewProviders": [],
+            "hostDirectives": [],
+            "inputsClass": [],
+            "outputsClass": [],
+            "propertiesClass": [
+                {
+                    "name": "currentPage",
+                    "defaultValue": "1",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 19
+                },
+                {
+                    "name": "films",
+                    "defaultValue": "[]",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Films[]",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 18
+                },
+                {
+                    "name": "films250Service",
+                    "defaultValue": "inject(GetFilmsService)",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "unknown",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 16
+                },
+                {
+                    "name": "totalPages",
+                    "defaultValue": "1",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "number",
+                    "indexKey": "",
+                    "optional": false,
+                    "description": "",
+                    "line": 20
+                }
+            ],
+            "methodsClass": [
+                {
+                    "name": "loadFilms",
+                    "args": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": ""
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 27,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                },
+                {
+                    "name": "ngOnInit",
+                    "args": [],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 22,
+                    "deprecated": false,
+                    "deprecationMessage": ""
+                },
+                {
+                    "name": "onPageChanges",
+                    "args": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": ""
+                        }
+                    ],
+                    "optional": false,
+                    "returnType": "void",
+                    "typeParameters": [],
+                    "line": 41,
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "jsdoctags": [
+                        {
+                            "name": "page",
+                            "type": "number",
+                            "deprecated": false,
+                            "deprecationMessage": "",
+                            "tagName": {
+                                "text": "param"
+                            }
+                        }
+                    ]
+                }
+            ],
+            "deprecated": false,
+            "deprecationMessage": "",
+            "hostBindings": [],
+            "hostListeners": [],
+            "standalone": true,
+            "imports": [
+                {
+                    "name": "FilmsGridComponent",
+                    "type": "component"
+                },
+                {
+                    "name": "CdkContextMenuTrigger"
+                },
+                {
+                    "name": "PaginationComponent",
+                    "type": "component"
+                }
+            ],
+            "description": "",
+            "rawdescription": "\n",
+            "type": "component",
+            "sourceCode": "import { Component, inject, OnInit } from '@angular/core';\r\nimport { FilmsGridComponent } from '../films-grid/films-grid.component';\r\nimport { GetFilmsService } from '../../services/get-films.service';\r\nimport { Films, FilmsCollectionResponse } from '../../interfaces/interfaces';\r\nimport { CdkContextMenuTrigger } from '@angular/cdk/menu';\r\nimport { PaginationComponent } from '../pagination/pagination.component';\r\n\r\n@Component({\r\n  selector: 'app-search-top-films',\r\n  imports: [FilmsGridComponent, CdkContextMenuTrigger, PaginationComponent],\r\n  standalone: true,\r\n  templateUrl: './search-top-films.component.html',\r\n  styleUrl: './search-top-films.component.scss',\r\n})\r\nexport class SearchTopFilmsComponent implements OnInit {\r\n  films250Service = inject(GetFilmsService);\r\n\r\n  films: Films[] = [];\r\n  currentPage = 1;\r\n  totalPages = 1;\r\n\r\n  ngOnInit(): void {\r\n    console.log('Нажата кнопка \"Получить фильмы\"');\r\n    this.loadFilms(this.currentPage);\r\n  }\r\n\r\n  loadFilms(page: number): void {\r\n    this.films250Service.getObjectCollection(page).subscribe({\r\n      next: (response: FilmsCollectionResponse) => {\r\n        console.log('Получена коллекция фильмов', response);\r\n        this.films = response.items;\r\n        this.totalPages = response.totalPages;\r\n        this.currentPage = page;\r\n      },\r\n      error: (error) => {\r\n        console.error('Ошибка загрузки фильмов', error);\r\n      },\r\n    });\r\n  }\r\n\r\n  onPageChanges(page: number): void {\r\n    this.loadFilms(page);\r\n  }\r\n}\r\n",
+            "styleUrl": "./search-top-films.component.scss",
+            "assetsDirs": [],
+            "styleUrlsData": "",
+            "stylesData": "",
+            "extends": [],
+            "implements": [
+                "OnInit"
+            ],
+            "templateData": "<div class=\"search-top-films\">\r\n  <app-films-grid [films]=\"films\"></app-films-grid>\r\n  @if(totalPages > 1) {\r\n  <app-pagination\r\n    [currentPage]=\"currentPage\"\r\n    [totalPages]=\"totalPages\"\r\n    (pageChanged)=\"onPageChanges($event)\"\r\n  ></app-pagination>\r\n  }\r\n</div>\r\n"
+        }
+    ],
+    "modules": [],
+    "miscellaneous": {
+        "variables": [
+            {
+                "name": "appConfig",
+                "ctype": "miscellaneous",
+                "subtype": "variable",
+                "file": "src/app/app.config.ts",
+                "deprecated": false,
+                "deprecationMessage": "",
+                "type": "ApplicationConfig",
+                "defaultValue": "{\r\n  providers: [\r\n    provideZoneChangeDetection({ eventCoalescing: true }),\r\n    provideRouter(routes),\r\n    provideHttpClient(),\r\n  ],\r\n}"
+            },
+            {
+                "name": "environment",
+                "ctype": "miscellaneous",
+                "subtype": "variable",
+                "file": "src/environments/environment.development.ts",
+                "deprecated": false,
+                "deprecationMessage": "",
+                "type": "object",
+                "defaultValue": "{\n  API_URL: 'https://kinopoiskapiunofficial.tech/api',\n  API_KEY: '8e0f4c4f-68b3-418f-a7fb-a6c691d4d7d2',\n}"
+            },
+            {
+                "name": "environment",
+                "ctype": "miscellaneous",
+                "subtype": "variable",
+                "file": "src/environments/environment.ts",
+                "deprecated": false,
+                "deprecationMessage": "",
+                "type": "object",
+                "defaultValue": "{}"
+            },
+            {
+                "name": "routes",
+                "ctype": "miscellaneous",
+                "subtype": "variable",
+                "file": "src/app/app.routes.ts",
+                "deprecated": false,
+                "deprecationMessage": "",
+                "type": "Routes",
+                "defaultValue": "[\r\n  {\r\n    path: 'top250',\r\n    component: SearchTopFilmsComponent,\r\n  },\r\n  {\r\n    path: 'search',\r\n    component: SearchByGenreComponent,\r\n  },\r\n]"
+            }
+        ],
+        "functions": [],
+        "typealiases": [],
+        "enumerations": [],
+        "groupedVariables": {
+            "src/app/app.config.ts": [
+                {
+                    "name": "appConfig",
+                    "ctype": "miscellaneous",
+                    "subtype": "variable",
+                    "file": "src/app/app.config.ts",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "ApplicationConfig",
+                    "defaultValue": "{\r\n  providers: [\r\n    provideZoneChangeDetection({ eventCoalescing: true }),\r\n    provideRouter(routes),\r\n    provideHttpClient(),\r\n  ],\r\n}"
+                }
+            ],
+            "src/environments/environment.development.ts": [
+                {
+                    "name": "environment",
+                    "ctype": "miscellaneous",
+                    "subtype": "variable",
+                    "file": "src/environments/environment.development.ts",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "object",
+                    "defaultValue": "{\n  API_URL: 'https://kinopoiskapiunofficial.tech/api',\n  API_KEY: '8e0f4c4f-68b3-418f-a7fb-a6c691d4d7d2',\n}"
+                }
+            ],
+            "src/environments/environment.ts": [
+                {
+                    "name": "environment",
+                    "ctype": "miscellaneous",
+                    "subtype": "variable",
+                    "file": "src/environments/environment.ts",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "object",
+                    "defaultValue": "{}"
+                }
+            ],
+            "src/app/app.routes.ts": [
+                {
+                    "name": "routes",
+                    "ctype": "miscellaneous",
+                    "subtype": "variable",
+                    "file": "src/app/app.routes.ts",
+                    "deprecated": false,
+                    "deprecationMessage": "",
+                    "type": "Routes",
+                    "defaultValue": "[\r\n  {\r\n    path: 'top250',\r\n    component: SearchTopFilmsComponent,\r\n  },\r\n  {\r\n    path: 'search',\r\n    component: SearchByGenreComponent,\r\n  },\r\n]"
+                }
+            ]
+        },
+        "groupedFunctions": {},
+        "groupedEnumerations": {},
+        "groupedTypeAliases": {}
+    },
+    "routes": {
+        "name": "<root>",
+        "kind": "module",
+        "children": [
+            {
+                "name": "SearchTopFilmsComponent",
+                "kind": "component",
+                "path": "top250",
+                "filename": "src/app/app.routes.ts"
+            },
+            {
+                "name": "SearchByGenreComponent",
+                "kind": "component",
+                "path": "search",
+                "filename": "src/app/app.routes.ts"
+            }
+        ]
+    },
+    "coverage": {
+        "count": 0,
+        "status": "low",
+        "files": [
+            {
+                "filePath": "src/app/app.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "AppComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/2",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/app.config.ts",
+                "type": "variable",
+                "linktype": "miscellaneous",
+                "linksubtype": "variable",
+                "name": "appConfig",
+                "coveragePercent": 0,
+                "coverageCount": "0/1",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/app.routes.ts",
+                "type": "variable",
+                "linktype": "miscellaneous",
+                "linksubtype": "variable",
+                "name": "routes",
+                "coveragePercent": 0,
+                "coverageCount": "0/1",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/components/films-card/films-card.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "FilmsCardComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/2",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/components/films-grid/films-grid.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "FilmsGridComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/2",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/components/header/header.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "HeaderComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/13",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/components/pagination/pagination.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "PaginationComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/5",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/components/search-by-genre/search-by-genre.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "SearchByGenreComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/12",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/components/search-top-films/search-top-films.component.ts",
+                "type": "component",
+                "linktype": "component",
+                "name": "SearchTopFilmsComponent",
+                "coveragePercent": 0,
+                "coverageCount": "0/8",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/interfaces/interfaces.ts",
+                "type": "interface",
+                "linktype": "interface",
+                "name": "Films",
+                "coveragePercent": 0,
+                "coverageCount": "0/18",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/interfaces/interfaces.ts",
+                "type": "interface",
+                "linktype": "interface",
+                "name": "FilmsCollectionResponse",
+                "coveragePercent": 0,
+                "coverageCount": "0/4",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/interfaces/interfaces.ts",
+                "type": "interface",
+                "linktype": "interface",
+                "name": "FilterApiResponseInterface",
+                "coveragePercent": 0,
+                "coverageCount": "0/3",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/interfaces/interfaces.ts",
+                "type": "interface",
+                "linktype": "interface",
+                "name": "GenreInterface",
+                "coveragePercent": 0,
+                "coverageCount": "0/3",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/services/get-films-by-genre.service.ts",
+                "type": "injectable",
+                "linktype": "injectable",
+                "name": "GetFilmsByGenreService",
+                "coveragePercent": 0,
+                "coverageCount": "0/6",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/services/get-films.service.ts",
+                "type": "injectable",
+                "linktype": "injectable",
+                "name": "GetFilmsService",
+                "coveragePercent": 0,
+                "coverageCount": "0/6",
+                "status": "low"
+            },
+            {
+                "filePath": "src/app/services/get-genres-api.service.ts",
+                "type": "injectable",
+                "linktype": "injectable",
+                "name": "GetGenresApiService",
+                "coveragePercent": 0,
+                "coverageCount": "0/5",
+                "status": "low"
+            },
+            {
+                "filePath": "src/environments/environment.development.ts",
+                "type": "variable",
+                "linktype": "miscellaneous",
+                "linksubtype": "variable",
+                "name": "environment",
+                "coveragePercent": 0,
+                "coverageCount": "0/1",
+                "status": "low"
+            },
+            {
+                "filePath": "src/environments/environment.ts",
+                "type": "variable",
+                "linktype": "miscellaneous",
+                "linksubtype": "variable",
+                "name": "environment",
+                "coveragePercent": 0,
+                "coverageCount": "0/1",
+                "status": "low"
+            }
+        ]
+    }
+}
